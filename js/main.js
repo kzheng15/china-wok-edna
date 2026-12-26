@@ -1,6 +1,6 @@
 // Set enabled to false to hide the sign on every page.
 const holidayNotice = {
-  enabled: false,
+  enabled: true,
   title: "Christmas Hours🎄",
   message: "We’ll be closed December 25 and 26, 2026. We will be open Sunday, December 27."
 };
