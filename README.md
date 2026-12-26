@@ -1,35 +1,64 @@
 ﻿# China Wok · Edna, Texas
 
-A mobile-friendly website for China Wok, a Chinese restaurant on West Main Street in Edna, Texas. Customers can browse the menu, check hours, call the restaurant, and get directions.
+The website for China Wok, a family-owned Chinese restaurant in Edna, Texas, offering dine-in, takeout, and catering. It gives customers the menu, prices, hours, phone number, and directions on a phone or computer.
 
-**[Visit the live website on Cloudflare Pages](https://chinawokedna.pages.dev/)**
+**[Visit the website](https://chinawokedna.pages.dev/)**
 
-## The digital menu
+## Pages
 
-The menu follows the numbering on the restaurant’s printed menu, so customers can find a lunch special or combination plate by the same number they use when ordering by phone. Each category lists its prices, including portion sizes and side choices where applicable.
+| Page | What’s on it |
+| --- | --- |
+| [Home](index.html) | Photo header, links to the menu and directions, address, hours, phone number, and map |
+| [Menu](menu.html) | Printed menu photos and the digital menu |
+| [Contact & Hours](contact.html) | Address, phone number, weekly hours, and map |
+| [About](about.html) | A short introduction to the restaurant |
 
-A pepper marks spicy dishes and, for plates with two choices, identifies the spicy option. Customers can open selected dish names to read ingredient details. Both sides of the printed menu are also available in a zoomable photo viewer.
+## What has been built
 
-## How the site works
+### Digital menu
 
-The four pages use HTML, CSS, and vanilla JavaScript. The menu page loads dish data from a single JSON file. The site runs on a static web server with no build step.
+- 16 categories, from lunch specials and appetizers to chef specials, the health menu, and combination plates.
+- Item numbers that follow the printed menu, to make ordering by phone easier.
+- Prices, with separate prices for sizes and side choices where they apply.
+- A pepper on spicy dishes, including the spicy option in a two-choice plate.
+- Ingredient details for many dishes: hover with a mouse, or click or tap to keep them open.
+- Allergen notes on certain dishes, and a prompt to contact the restaurant about food allergies.
+- Category links and “Back to categories” buttons for moving around the long menu.
+
+### Printed menu viewer
+
+Both sides of the paper menu can be opened in a larger view and zoomed.
+
+### Site-wide
+
+- Layouts that adjust for phones and larger screens.
+- A collapsible navigation menu on small screens, plus a Menu shortcut on the home page.
+- Tap-to-call phone links and Google Maps directions.
+- A holiday banner that can be switched on or off for every page.
+
+## How it’s built
+
+HTML, CSS, and vanilla JavaScript, with no build step. The digital menu is generated from a single JSON file.
+
+The site is hosted on Cloudflare Pages and connected to this GitHub repository. Pushing to `main` publishes the changes.
+
+## Updating the site
 
 | To update | Edit |
 | --- | --- |
-| Dishes, prices, and shared ingredient lists | [Menu data](data/menu.json) |
-| Menu layout and interactions | [Menu page](menu.html), [menu styles](css/menu.css), and [menu script](js/menu.js) |
-| Hours, phone number, or directions | [Contact & Hours](contact.html) and the [homepage](index.html) |
-| Restaurant introduction | [About page](about.html) |
-| Site colors, typography, and responsive layout | [Shared stylesheet](css/styles.css) |
+| Dishes, prices, and ingredients | [Menu data](data/menu.json) |
+| Menu behavior and appearance | [Menu script](js/menu.js) and [menu styles](css/menu.css) |
+| Holiday banner and navigation | [Main script](js/main.js) |
+| Hours, address, or phone number | [Home](index.html) and [Contact & Hours](contact.html) |
+| Colors, fonts, and layout | [Shared stylesheet](css/styles.css) |
+| Photos, map, and printed menu images | `assets/images/` |
 
-## Run locally
+### Holiday banner
 
-Open the project folder in VS Code. With the Live Server extension installed, right-click `index.html` and select **Open with Live Server**. Follow **Menu** to check that the digital menu loads. Saving a file refreshes the preview.
+In `js/main.js`, edit the `title` and `message` under `holidayNotice`. Set `enabled` to `true` to show the banner or `false` to hide it.
 
-## Project status
+## Running it locally
 
-- [x] Build the responsive pages and transcribe the printed menu.
-- [x] Add ingredient details, serving options, and the printed-menu viewer.
-- [ ] Review menu prices and business hours regularly.
-- [ ] Complete the accessibility and performance review.
-- [x] Deploy to Cloudflare Pages.
+1. Open the project folder in VS Code.
+2. With the Live Server extension installed, right-click `index.html` and choose **Open with Live Server**. The digital menu needs a local server to load.
+3. Open **Menu** and check that the dishes appear.
