@@ -2,6 +2,8 @@
 
 A mobile-friendly website for China Wok, a Chinese restaurant on West Main Street in Edna, Texas. Customers can browse the menu, check hours, call the restaurant, and get directions.
 
+**[Visit the live website on Cloudflare Pages](https://chinawokedna.pages.dev/)**
+
 ## The digital menu
 
 The menu follows the numbering on the restaurant’s printed menu, so customers can find a lunch special or combination plate by the same number they use when ordering by phone. Each category lists its prices, including portion sizes and side choices where applicable.
@@ -28,6 +30,6 @@ Open the project folder in VS Code. With the Live Server extension installed, ri
 
 - [x] Build the responsive pages and transcribe the printed menu.
 - [x] Add ingredient details, serving options, and the printed-menu viewer.
-- [ ] Confirm current menu prices and business hours before launch.
+- [ ] Review menu prices and business hours regularly.
 - [ ] Complete the accessibility and performance review.
-- [ ] Deploy to Cloudflare Pages.
+- [x] Deploy to Cloudflare Pages.
