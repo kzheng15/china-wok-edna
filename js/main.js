@@ -1,3 +1,22 @@
+// Set enabled to false to hide the sign on every page.
+const holidayNotice = {
+  enabled: false,
+  title: "Christmas Hours🎄",
+  message: "We’ll be closed December 25 and 26, 2026. We will be open Sunday, December 27."
+};
+
+if (holidayNotice.enabled) {
+  const notice = document.createElement("aside");
+  notice.className = "holiday-notice";
+  notice.setAttribute("aria-label", "Holiday announcement");
+  const title = document.createElement("strong");
+  title.textContent = holidayNotice.title;
+  const message = document.createElement("span");
+  message.textContent = holidayNotice.message;
+  notice.append(title, message);
+  document.querySelector(".site-header").after(notice);
+}
+
 const navButton = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector("#site-nav");
 const desktopLayout = window.matchMedia("(min-width: 48rem)");
