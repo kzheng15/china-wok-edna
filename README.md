@@ -16,7 +16,7 @@ Once there is an HTML page, right-click it in VS Code and choose **Open with Liv
 
 - **Home** — Responsive navigation, photo hero, restaurant name and town, View Menu and Get Directions links, quick business details, introduction, featured photographs, hours and location preview, and footer.
 - **Menu** — Readable HTML generated from one JSON source for prices. Support categories and category links, names, descriptions, and confirmed sizes, lunch/dinner, buffet, drinks, and spicy labels as applicable. Include loading and failure messages. Consider search if the menu grows large.
-- **About** — Family introduction, approved history, welcoming message, and family or restaurant photographs.
+- **About** — Restaurant introduction, available services, menu link, and visitor information.
 - **Contact and Hours** — Verified street address, tap-to-call telephone link, weekly hours, holiday announcements, and Google Maps directions. A map embed is optional.
 - **Design** — Mobile-first, warm ivory (#FAF7F2), charcoal (#1C1917), deep red (#991B1B), muted gold (#C6A15B), and white. Use CSS custom properties for typography, colors, and spacing. Favor generous whitespace, readable prices, restrained transitions, clear focus indicators, and photography supplied with permission.
 - **Responsive behavior** — One site for all screens. Check for overflow, readable type, comfortable touch targets, responsive images, accessible collapsible mobile navigation, and balanced desktop layouts at 320, 375, 390, 430, 768, 1024, 1366, and 1920 pixels.
@@ -33,8 +33,8 @@ Create each entry when its lesson needs it. The repository root is the folder co
 | `.git/` | Local history and settings managed by Git |
 | `.gitignore` | Future rules for local files Git should ignore |
 | `index.html` | Homepage and default entry page |
-| `menu.html` | Digital menu page |
-| `about.html` | Family and restaurant story |
+| `menu.html` | Printed menu photos, zoom viewer, and digital menu with category navigation |
+| `about.html` | Restaurant introduction and services |
 | `contact.html` | Hours, phone, address, and directions |
 | `css/styles.css`, `css/menu.css` | Shared visual rules and menu-specific rules |
 | `js/main.js`, `js/menu.js` | Shared interactions and code that reads and displays the menu |
@@ -45,14 +45,25 @@ Create each entry when its lesson needs it. The repository root is the folder co
 ## Development roadmap and progress
 
 - [x] 0 · Inspect the workspace and tools, initialize local Git, document requirements, and prepare the content checklist.
-- [ ] 1 · Write the first unstyled homepage and practice semantic HTML.
-- [ ] 2 · Learn selectors, the cascade, inheritance, and the box model. Introduce typography and CSS variables.
-- [ ] 3 · Build mobile-first layouts with Flexbox, Grid, media queries, responsive units, and browser developer tools.
-- [ ] 4 · Polish the homepage hero, photography placeholders, business details, and footer.
-- [ ] 5 · Learn JavaScript and the DOM by implementing keyboard-accessible mobile navigation.
-- [ ] 6 · Model the menu in JSON, fetch it asynchronously, render categories and prices, and test loading and error states.
-- [ ] 7 · Build About and Contact and Hours, with telephone and directions links.
-- [ ] 8 · Incorporate approved photographs and family story, verify every menu item and price together, and remove placeholders.
+- [x] 1 · Create the unstyled homepage with semantic HTML and a local image placeholder.
+  - [x] Practice by adding a Welcome section in `index.html`.
+  - [x] Verify the Welcome section in Live Server.
+- [x] 2 · Connect the homepage stylesheet and introduce selectors, the cascade, inheritance, the box model, typography, and CSS variables.
+  - [x] Write a footer spacing rule and check its effect in the browser.
+- [x] 3 · Build the mobile-first header and homepage sections with Flexbox, Grid, and a media query. Verified both navigation links and the layout at all eight planned viewport widths in Edge.
+  - [ ] Use the browser's responsive preview to experiment with the two grid column widths.
+- [x] 4 · Build the homepage hero, menu preview, photography placeholders, visit details, and footer. Checked local links, images, and horizontal fit at all eight planned widths.
+  - [ ] Practice adding a label and value to the visit details list, then verify the pair at phone width.
+- [x] 5 · Add mobile navigation with a native button, keyboard support, and a desktop layout that keeps links visible.
+  - [ ] Inspect the button's expanded state in the console and practice logging a state change.
+- [x] Added a dedicated menu page with both printed photos, category links, 141 entries, and a load-error message. Use `spicy: true` for a spicy dish or `spicyChoice` for the exact name of its spicy alternative.
+- [x] 6 · Trace dish 51 from the JSON file through the menu loader and into the page.
+  - [ ] In `data/menu.json`, expand dish 51's display name from “Chicken w. Cashew Nut” to “Chicken with Cashew Nut.” Save, refresh the Live Server preview, and check the Chicken category. Its description and $13.50 category price should still appear.
+- [x] 7 · Add About and Contact & Hours pages, telephone and directions links, and a holiday announcement area. Printed menu photos open in a zoomable viewer with a Close button.
+- [ ] 8 · Verify current restaurant information and incorporate supplied photos.
+  - [x] Add the supplied panda photo to the homepage hero.
+  - [x] Cross-check the digital menu against both supplied printed panels, including lunch, combinations, and side-dependent prices.
+  - [ ] Confirm that the printed prices, selections, and hours are still current before launch.
 - [ ] 9 · Review accessibility, reduced motion, keyboard focus, image descriptions, page metadata, structured data, favicon, image performance, and local search. Add sitemap and robots files when the URL is known. Audit with Lighthouse.
 - [ ] 10 · Practice Git history, branches, commits, and recovery. Connect a GitHub repository.
 - [ ] 11 · Check screen sizes, links, console, navigation, contact details, and prices. When explicitly requested, deploy with Cloudflare Pages and learn HTTPS and automatic updates.
@@ -60,8 +71,12 @@ Create each entry when its lesson needs it. The repository root is the folder co
 
 ## Family content checklist
 
+The menu photos are in `assets/images/menu/`. Edit the digital transcription in `data/menu.json`. A category price applies to its dishes unless a dish has its own price or individually priced options. Edit the shared lists under `ingredientGroups` at the top of the file. Only dishes that reference a list in their own `ingredientGroups` field expand. A dish with two choices can reference both lists, each labeled separately. Chef-special descriptions appear above the shared vegetable list.
+
+
 - [ ] Confirm the public phone number, exact street address, and correct map pin.
 - [ ] Collect hours for each day, closure days, and any upcoming holiday exceptions with dates.
-- [ ] Get a legible copy of every current menu page. Confirm categories, spellings, descriptions, prices, portions, drinks, and any lunch, dinner, buffet, or spicy designations.
+- [x] Collect legible photos of the front and back of the printed menu.
+- [ ] Confirm changes since printing and any drinks or other offerings missing from the printed menu.
 - [ ] Gather original food, exterior, interior, and optional family photographs. Record what each depicts and permission to publish.
-- [ ] Ask the family for a short welcome, the history they want to share, and an approved logo if one exists.
+- [ ] Gather an approved restaurant logo if one exists.

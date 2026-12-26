@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | China Wok, Edna</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="index.html">China Wok</a>
+    <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>
+      <span aria-hidden="true">☰</span> Navigation
+    </button>
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+      <a href="index.html#welcome">Welcome</a>
+      <a href="menu.html" aria-current="page">Menu</a>
+      <a href="index.html#visit">Visit Us</a>
+      <a href="contact.html">Contact &amp; Hours</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="inner-page">
+    <h1>Our Menu</h1>
+    <section id="menu" class="info-section printed-menu">
+      <h2><a href="#digital-menu">Browse the Digital Menu ↓</a></h2>
+      <div class="menu-photos">
+        <figure>
+          <a href="assets/images/menu/front.jpg"><img src="assets/images/menu/front.jpg" alt="Open the front of the printed menu at full size" loading="lazy"></a>
+        </figure>
+        <figure>
+          <a href="assets/images/menu/back.jpg"><img src="assets/images/menu/back.jpg" alt="Open the back of the printed menu at full size" loading="lazy"></a>
+        </figure>
+      </div>
+      <dialog id="photo-viewer" aria-label="Enlarged printed menu">
+        <div class="photo-toolbar">
+          <button type="button" id="photo-zoom" aria-pressed="false">Zoom</button>
+          <form method="dialog"><button autofocus>Close</button></form>
+        </div>
+        <div class="photo-pane"><img alt=""></div>
+      </dialog>
+    </section>
+
+    <section id="digital-menu" class="info-section" aria-labelledby="digital-title">
+      <h2 id="digital-title">Digital Menu</h2>
+      <p>Food allergy? <a href="contact.html">Contact China Wok</a> about ingredients and preparation.</p>
+      <noscript>Enable JavaScript to browse the text menu, or <a href="#menu">view the printed menu</a>.</noscript>
+      <p id="menu-status" role="status"></p>
+      <nav id="category-links" aria-label="Menu categories" tabindex="-1"></nav>
+      <div id="menu-categories"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>China Wok · Edna, Texas</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

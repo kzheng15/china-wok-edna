@@ -1,0 +1,978 @@
+{
+  "ingredientGroups": {
+    "Mixed vegetables": [
+      "broccoli",
+      "carrots",
+      "water chestnuts",
+      "baby corn",
+      "mushrooms",
+      "snow peas"
+    ],
+    "Garlic, Hunan, and Szechuan vegetables": [
+      "broccoli",
+      "carrots",
+      "water chestnuts",
+      "baby corn",
+      "mushrooms",
+      "snow peas",
+      "onions",
+      "bell peppers"
+    ],
+    "Chicken with cashews": [
+      "celery",
+      "carrots",
+      "water chestnuts",
+      "baby corn",
+      "mushrooms",
+      "cashews"
+    ],
+    "Kung Po Chicken": [
+      "celery",
+      "carrots",
+      "water chestnuts",
+      "baby corn",
+      "mushrooms",
+      "bell peppers",
+      "peanuts"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Lunch Special",
+      "note": "Monday–Friday 11 am–3 pm • Sunday 11 am–2 pm. Served with pork fried rice or white rice and an egg roll.",
+      "price": 9.5,
+      "items": [
+        {
+          "number": "L1",
+          "name": "Sweet & Sour Chicken"
+        },
+        {
+          "number": "L2",
+          "name": "Chicken w. Broccoli"
+        },
+        {
+          "number": "L3",
+          "name": "General Tso’s Chicken or Sesame Chicken",
+          "spicyChoice": "General Tso’s Chicken"
+        },
+        {
+          "number": "L4",
+          "name": "Cashew Chicken or Kung Po Chicken",
+          "spicyChoice": "Kung Po Chicken",
+          "allergenNote": "Cashew Chicken contains cashews. Kung Po Chicken contains peanuts.",
+          "ingredientGroups": [
+            "Chicken with cashews",
+            "Kung Po Chicken"
+          ]
+        },
+        {
+          "number": "L5",
+          "name": "Chicken Lo Mein"
+        },
+        {
+          "number": "L6",
+          "name": "Hot & Spicy Chicken",
+          "spicy": true
+        },
+        {
+          "number": "L7",
+          "name": "Chicken w. Mixed Vegetable",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "L8",
+          "name": "Chicken w. Mushroom"
+        },
+        {
+          "number": "L9",
+          "name": "Chicken w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "L10",
+          "name": "Orange Chicken",
+          "spicy": true
+        },
+        {
+          "number": "L11",
+          "name": "Sweet & Sour Pork"
+        },
+        {
+          "number": "L12",
+          "name": "Pork w. Broccoli"
+        },
+        {
+          "number": "L13",
+          "name": "Pork Lo Mein"
+        },
+        {
+          "number": "L14",
+          "name": "Pork w. Mixed Vegetable",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "L15",
+          "name": "Pork w. Mushroom"
+        },
+        {
+          "number": "L16",
+          "name": "Pork w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "L17",
+          "name": "Vegetables Delight"
+        },
+        {
+          "number": "L18",
+          "name": "Broccoli w. Brown Sauce"
+        },
+        {
+          "number": "L19",
+          "name": "Beef w. Broccoli"
+        },
+        {
+          "number": "L20",
+          "name": "Beef w. Mixed Vegetable",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "L21",
+          "name": "Pepper Steak w. Onion"
+        },
+        {
+          "number": "L22",
+          "name": "Beef Lo Mein"
+        },
+        {
+          "number": "L23",
+          "name": "Beef w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "L24",
+          "name": "Beef w. Mushroom"
+        },
+        {
+          "number": "L25",
+          "name": "Shrimp w. Broccoli"
+        },
+        {
+          "number": "L26",
+          "name": "Shrimp Lo Mein"
+        },
+        {
+          "number": "L27",
+          "name": "Shrimp w. Mixed Vegetable",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "L28",
+          "name": "Shrimp w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "L29",
+          "name": "Shrimp w. Mushroom"
+        },
+        {
+          "number": "L30",
+          "name": "Kung Po Shrimp",
+          "spicy": true
+        }
+      ]
+    },
+    {
+      "name": "Special Plates",
+      "items": [
+        {
+          "number": "1",
+          "name": "Chicken Wings (4)",
+          "options": {
+            "Plain": 8.99,
+            "French fries": 11.5,
+            "Pork or chicken fried rice": 11.95,
+            "Shrimp or beef fried rice": 12.5,
+            "Combination fried rice": 12.99
+          }
+        },
+        {
+          "number": "2",
+          "name": "Fried Shrimp (10)",
+          "options": {
+            "Plain": 7.75,
+            "French fries": 10.5,
+            "Pork or chicken fried rice": 10.95,
+            "Shrimp or beef fried rice": 11.25,
+            "Combination fried rice": 11.5
+          }
+        },
+        {
+          "number": "3",
+          "name": "Chicken Nuggets (10)",
+          "options": {
+            "Plain": 5.95,
+            "French fries": 9.25,
+            "Pork or chicken fried rice": 10.25,
+            "Shrimp or beef fried rice": 10.5,
+            "Combination fried rice": 10.75
+          }
+        }
+      ]
+    },
+    {
+      "name": "Appetizers",
+      "items": [
+        {
+          "number": "4",
+          "name": "Egg Roll (1)",
+          "price": 1.9
+        },
+        {
+          "number": "5",
+          "name": "Spring Roll (1)",
+          "price": 1.9
+        },
+        {
+          "number": "7",
+          "name": "Crab Rangoon (8)",
+          "price": 7.95
+        },
+        {
+          "number": "8",
+          "name": "Chicken on Stick (4)",
+          "price": 7.95
+        },
+        {
+          "number": "9",
+          "name": "Steamed Dumpling (10)",
+          "price": 7.95
+        },
+        {
+          "number": "10",
+          "name": "Fried Dumpling (10)",
+          "price": 7.95
+        },
+        {
+          "number": "12",
+          "name": "Pu Pu Platter (for 2)",
+          "price": 14.75,
+          "description": "Egg roll, chicken wing, chicken on stick, crab rangoon, sweet & sour chicken and shrimp."
+        },
+        {
+          "number": "13",
+          "name": "French Fries",
+          "options": {
+            "Small": 4.5,
+            "Large": 6.25
+          }
+        }
+      ]
+    },
+    {
+      "name": "Soup",
+      "note": "With crispy noodles.",
+      "items": [
+        {
+          "number": "15",
+          "name": "Wonton Soup",
+          "options": {
+            "Small (Pt.)": 4.75,
+            "Large (Qt.)": 7.75
+          }
+        },
+        {
+          "number": "16",
+          "name": "Egg Drop Soup",
+          "options": {
+            "Small (Pt.)": 4.75,
+            "Large (Qt.)": 7.75
+          }
+        },
+        {
+          "number": "17",
+          "name": "Hot & Sour Soup",
+          "spicy": true,
+          "options": {
+            "Small (Pt.)": 4.75,
+            "Large (Qt.)": 7.75
+          }
+        },
+        {
+          "number": "18",
+          "name": "Chicken Noodle Soup",
+          "options": {
+            "Large (Qt.)": 7.75
+          }
+        },
+        {
+          "number": "19",
+          "name": "Chicken Rice Soup",
+          "options": {
+            "Large (Qt.)": 7.75
+          }
+        },
+        {
+          "number": "20",
+          "name": "House Special Soup",
+          "options": {
+            "Large (Qt.)": 8.75
+          }
+        }
+      ]
+    },
+    {
+      "name": "Noodle",
+      "note": "Soft noodles or rice noodles. Rice noodle dishes contain egg.",
+      "items": [
+        {
+          "number": "21",
+          "name": "Vegetable",
+          "price": 10.75
+        },
+        {
+          "number": "22",
+          "name": "Roast Pork or Chicken",
+          "price": 10.95
+        },
+        {
+          "number": "23",
+          "name": "Beef or Shrimp",
+          "price": 11.25
+        },
+        {
+          "number": "24",
+          "name": "Combination",
+          "price": 11.5
+        },
+        {
+          "number": "25",
+          "name": "Singapore Mei Fun",
+          "spicy": true,
+          "price": 11.75
+        }
+      ]
+    },
+    {
+      "name": "Fried Rice",
+      "items": [
+        {
+          "number": "26",
+          "name": "Vegetable Fried Rice",
+          "price": 9.5
+        },
+        {
+          "number": "27",
+          "name": "Roast Pork or Chicken Fried Rice",
+          "price": 10.25
+        },
+        {
+          "number": "28",
+          "name": "Beef or Shrimp Fried Rice",
+          "price": 10.5
+        },
+        {
+          "number": "29",
+          "name": "Combination Fried Rice",
+          "price": 10.75
+        }
+      ]
+    },
+    {
+      "name": "Egg Foo Young",
+      "note": "Served with white rice.",
+      "items": [
+        {
+          "number": "30",
+          "name": "Vegetable Egg Foo Young",
+          "price": 12.5
+        },
+        {
+          "number": "31",
+          "name": "Roast Pork or Chicken Egg Foo Young",
+          "price": 12.95
+        },
+        {
+          "number": "32",
+          "name": "Beef or Shrimp Egg Foo Young",
+          "price": 13.25
+        },
+        {
+          "number": "33",
+          "name": "Combination Egg Foo Young",
+          "price": 13.5
+        }
+      ]
+    },
+    {
+      "name": "Sweet & Sour",
+      "note": "Served with white rice.",
+      "items": [
+        {
+          "number": "34",
+          "name": "Sweet & Sour Pork",
+          "price": 12.95
+        },
+        {
+          "number": "35",
+          "name": "Sweet & Sour Chicken",
+          "price": 12.95
+        },
+        {
+          "number": "36",
+          "name": "Sweet & Sour Shrimp",
+          "price": 13.5
+        },
+        {
+          "number": "37",
+          "name": "Sweet & Sour Combination",
+          "price": 13.75
+        }
+      ]
+    },
+    {
+      "name": "Vegetables",
+      "note": "Served with white rice.",
+      "price": 12.5,
+      "items": [
+        {
+          "number": "38",
+          "name": "Vegetable Delight"
+        },
+        {
+          "number": "39",
+          "name": "Broccoli w. Garlic Sauce",
+          "spicy": true
+        },
+        {
+          "number": "40",
+          "name": "Broccoli w. Brown Sauce"
+        }
+      ]
+    },
+    {
+      "name": "Roast Pork",
+      "note": "Served with white rice.",
+      "price": 13.5,
+      "items": [
+        {
+          "number": "41",
+          "name": "Roast Pork w. Vegetables"
+        },
+        {
+          "number": "42",
+          "name": "Roast Pork w. Broccoli"
+        },
+        {
+          "number": "43",
+          "name": "Roast Pork w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "44",
+          "name": "Roast Pork w. Szechuan Style",
+          "spicy": true,
+          "description": "The sauce contains ketchup.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "45",
+          "name": "Roast Pork w. Hunan Style",
+          "spicy": true,
+          "description": "Served in a black bean sauce.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "46",
+          "name": "Roast Pork w. Mushrooms"
+        }
+      ]
+    },
+    {
+      "name": "Chicken",
+      "note": "Served with white rice.",
+      "price": 13.5,
+      "items": [
+        {
+          "number": "47",
+          "name": "Lemon Chicken"
+        },
+        {
+          "number": "48",
+          "name": "Chicken w. Broccoli"
+        },
+        {
+          "number": "49",
+          "name": "Chicken w. Mixed Vegetables",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "50",
+          "name": "Moo Goo Gai Pan"
+        },
+        {
+          "number": "51",
+          "name": "Chicken w. Cashew Nut",
+          "allergenNote": "Contains cashews.",
+          "ingredientGroups": [
+            "Chicken with cashews"
+          ]
+        },
+        {
+          "number": "52",
+          "name": "Chicken w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "53",
+          "name": "Kung Po Chicken",
+          "spicy": true,
+          "allergenNote": "Contains peanuts.",
+          "ingredientGroups": [
+            "Kung Po Chicken"
+          ]
+        },
+        {
+          "number": "54",
+          "name": "Hunan Chicken",
+          "spicy": true,
+          "description": "Served in a black bean sauce.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "55",
+          "name": "Szechuan Chicken",
+          "spicy": true,
+          "description": "The sauce contains ketchup.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "56",
+          "name": "Hot & Spicy Chicken",
+          "spicy": true
+        },
+        {
+          "number": "57",
+          "name": "Chicken w. Mushrooms"
+        },
+        {
+          "number": "58",
+          "name": "Chicken w. Curry Sauce",
+          "spicy": true
+        }
+      ]
+    },
+    {
+      "name": "Beef",
+      "note": "Served with white rice.",
+      "price": 13.75,
+      "items": [
+        {
+          "number": "59",
+          "name": "Pepper Steak w. Onion"
+        },
+        {
+          "number": "60",
+          "name": "Beef w. Broccoli"
+        },
+        {
+          "number": "61",
+          "name": "Beef w. Mixed Vegetables",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "62",
+          "name": "Beef w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "63",
+          "name": "Hunan Beef",
+          "spicy": true,
+          "description": "Served in a black bean sauce.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "64",
+          "name": "Szechuan Beef",
+          "spicy": true,
+          "description": "The sauce contains ketchup.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "65",
+          "name": "Beef w. Mushrooms"
+        },
+        {
+          "number": "66",
+          "name": "Beef w. Snow Peas"
+        },
+        {
+          "number": "67",
+          "name": "Beef w. Curry Sauce",
+          "spicy": true
+        }
+      ]
+    },
+    {
+      "name": "Seafood",
+      "note": "Served with white rice.",
+      "price": 13.95,
+      "items": [
+        {
+          "number": "68",
+          "name": "Shrimp w. Broccoli"
+        },
+        {
+          "number": "69",
+          "name": "Shrimp w. Mixed Vegetables",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "70",
+          "name": "Shrimp w. Cashew Nut"
+        },
+        {
+          "number": "71",
+          "name": "Kung Po Shrimp",
+          "spicy": true
+        },
+        {
+          "number": "72",
+          "name": "Shrimp w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "73",
+          "name": "Szechuan Shrimp",
+          "spicy": true,
+          "description": "The sauce contains ketchup.",
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "74",
+          "name": "Shrimp w. Lobster Sauce"
+        },
+        {
+          "number": "75",
+          "name": "Shrimp w. Mushrooms"
+        },
+        {
+          "number": "76",
+          "name": "Shrimp w. Snow Peas"
+        },
+        {
+          "number": "77",
+          "name": "Shrimp w. Curry Sauce",
+          "spicy": true
+        }
+      ]
+    },
+    {
+      "name": "Chef Special",
+      "note": "Served with white rice.",
+      "items": [
+        {
+          "number": "CS1",
+          "name": "Happy Family",
+          "price": 16.5,
+          "description": "Crab meat, shrimp, chicken, beef, and roast pork, sautéed with mixed vegetables in brown sauce.",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "CS2",
+          "name": "Seafood Delight",
+          "price": 16.5,
+          "description": "Shrimp, crab meat, and scallops with mixed vegetables in white sauce.",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "CS3",
+          "name": "General Tso’s Chicken",
+          "spicy": true,
+          "price": 14.25,
+          "description": "Crunchy chicken in spicy General Tso’s sauce."
+        },
+        {
+          "number": "CS4",
+          "name": "Sesame Chicken",
+          "price": 14.25,
+          "description": "Crunchy chicken in sesame sauce."
+        },
+        {
+          "number": "CS5",
+          "name": "Orange Chicken",
+          "spicy": true,
+          "price": 14.25,
+          "description": "Crunchy chicken in orange-flavored sauce."
+        },
+        {
+          "number": "CS6",
+          "name": "Triple Delight",
+          "price": 14.75,
+          "ingredients": [
+            "Beef",
+            "shrimp",
+            "chicken",
+            "mixed vegetables"
+          ],
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "CS7",
+          "name": "Mongolian Beef",
+          "spicy": true,
+          "price": 14.75,
+          "description": "Beef, onion and scallion in Mongolian sauce."
+        },
+        {
+          "number": "CS8",
+          "name": "Orange Beef",
+          "spicy": true,
+          "price": 14.75
+        },
+        {
+          "number": "CS9",
+          "name": "Shrimp & Scallop w. Garlic Sauce",
+          "spicy": true,
+          "price": 16.25,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "CS10",
+          "name": "Dragon & Phoenix",
+          "price": 16.5,
+          "description": "General Tso’s chicken paired with jumbo shrimp and mixed vegetables in brown sauce.",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "CS12",
+          "name": "Sesame Shrimp",
+          "price": 15.25
+        },
+        {
+          "number": "CS13",
+          "name": "Four Season",
+          "price": 15.25,
+          "description": "Beef, shrimp, roast pork and chicken with mixed vegetables in brown sauce.",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Health Menu",
+      "note": "Steamed and served with white rice.",
+      "items": [
+        {
+          "number": "1",
+          "name": "Mixed Vegetable",
+          "price": 12.5,
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "2",
+          "name": "Chicken w. Mixed Vegetable",
+          "price": 13.5,
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "3",
+          "name": "Chicken w. Broccoli",
+          "price": 13.5
+        },
+        {
+          "number": "4",
+          "name": "Shrimp w. Broccoli",
+          "price": 13.95
+        },
+        {
+          "number": "5",
+          "name": "Shrimp w. Mixed Vegetable",
+          "price": 13.95,
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Special Combination",
+      "note": "Served with pork fried rice and an egg roll.",
+      "price": 11.25,
+      "items": [
+        {
+          "number": "C1",
+          "name": "General Tso’s Chicken or Sesame Chicken",
+          "spicyChoice": "General Tso’s Chicken"
+        },
+        {
+          "number": "C2",
+          "name": "Pepper Steak w. Onion"
+        },
+        {
+          "number": "C3",
+          "name": "Moo Goo Gai Pan"
+        },
+        {
+          "number": "C4",
+          "name": "Lemon Chicken"
+        },
+        {
+          "number": "C5",
+          "name": "Beef or Chicken or Pork w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        },
+        {
+          "number": "C6",
+          "name": "Hot & Spicy Chicken",
+          "spicy": true
+        },
+        {
+          "number": "C7",
+          "name": "Chicken w. Cashew Nuts or Kung Po Chicken",
+          "spicyChoice": "Kung Po Chicken",
+          "allergenNote": "Cashew Chicken contains cashews. Kung Po Chicken contains peanuts.",
+          "ingredientGroups": [
+            "Chicken with cashews",
+            "Kung Po Chicken"
+          ]
+        },
+        {
+          "number": "C8",
+          "name": "Pork w. Broccoli"
+        },
+        {
+          "number": "C9",
+          "name": "Orange Chicken",
+          "spicy": true
+        },
+        {
+          "number": "C10",
+          "name": "Sweet & Sour Chicken or Pork"
+        },
+        {
+          "number": "C11",
+          "name": "Chicken or Beef w. Broccoli"
+        },
+        {
+          "number": "C12",
+          "name": "Kung Po Shrimp",
+          "spicy": true
+        },
+        {
+          "number": "C13",
+          "name": "Pork or Chicken or Beef w. Mixed Vegetables",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "C14",
+          "name": "Pork or Chicken or Beef w. Mushroom"
+        },
+        {
+          "number": "C15",
+          "name": "Pork or Chicken or Beef or Shrimp Lo Mein"
+        },
+        {
+          "number": "C16",
+          "name": "Shrimp w. Broccoli"
+        },
+        {
+          "number": "C17",
+          "name": "Sweet & Sour Shrimp"
+        },
+        {
+          "number": "C18",
+          "name": "Shrimp w. Mixed Vegetable",
+          "ingredientGroups": [
+            "Mixed vegetables"
+          ]
+        },
+        {
+          "number": "C19",
+          "name": "Shrimp w. Mushroom"
+        },
+        {
+          "number": "C20",
+          "name": "Shrimp w. Garlic Sauce",
+          "spicy": true,
+          "ingredientGroups": [
+            "Garlic, Hunan, and Szechuan vegetables"
+          ]
+        }
+      ]
+    }
+  ]
+}
